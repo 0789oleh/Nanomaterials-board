@@ -1,0 +1,255 @@
+{
+  "main": {
+    "id": "5def6c2e51b25b6b",
+    "type": "split",
+    "children": [
+      {
+        "id": "261d4eea53f805dc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3bbb0e363d02e06a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Mesoscopic Physics and Quantium Engineering.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Mesoscopic Physics and Quantium Engineering"
+            }
+          },
+          {
+            "id": "00c3058778ce4e12",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Presentation.canvas",
+                "viewState": {
+                  "x": 413.66625452041626,
+                  "y": -0.16679763793945312,
+                  "zoom": -1
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Presentation"
+            }
+          },
+          {
+            "id": "912c6e2f8dd0d3ad",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "a-Schematic-device-structure-of-the-QD-light-emitting-diode-QLED-consisting-of.webp"
+              },
+              "icon": "lucide-image",
+              "title": "a-Schematic-device-structure-of-the-QD-light-emitting-diode-QLED-consisting-of"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "1760a5f4d7dcf0ce",
+    "type": "split",
+    "children": [
+      {
+        "id": "4157408cf784708b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "39644e3ecaf5e161",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "566986699eee0d28",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "39975e24a89d6e00",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 261.5
+  },
+  "right": {
+    "id": "656c4dfce1fe570a",
+    "type": "split",
+    "children": [
+      {
+        "id": "fb3b3dee86470e87",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "81a0259947dbd698",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Mesoscopic Physics and Quantium Engineering.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Mesoscopic Physics and Quantium Engineering"
+            }
+          },
+          {
+            "id": "2dc2cd7452d80567",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Mesoscopic Physics and Quantium Engineering.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Mesoscopic Physics and Quantium Engineering"
+            }
+          },
+          {
+            "id": "fb3c292d493b25e6",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "f5582e6d139e4402",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "282f0261c0313cc5",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Mesoscopic Physics and Quantium Engineering.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Mesoscopic Physics and Quantium Engineering"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "00c3058778ce4e12",
+  "lastOpenFiles": [
+    "Pasted image 20260427120725.png",
+    "Presentation.canvas",
+    "a-Schematic-device-structure-of-the-QD-light-emitting-diode-QLED-consisting-of.webp",
+    "Mesoscopic Physics and Quantium Engineering.md",
+    "Microphotography-of-Flux1-RSFQ-processor-Processor-is-designed-for-20GHz-clock.webp",
+    "Properties.md",
+    "a-Schematic-device-structure-of-the-QD-light-emitting-diode-QLED-consisting-of.webp.crdownload",
+    "Pasted image 20260427131244.png",
+    "Result.md",
+    "Pasted image 20260427123845.png",
+    "Materials/PDFs/zhang2016.pdf",
+    "Pasted image 20260427132814.png",
+    "Production and Morphology control.md",
+    "Pasted image 20260427122835.png",
+    "41467_2019_13133_Fig1_HTML.png",
+    "Pasted image 20260427134314.png",
+    "03 Speech.md",
+    "materials-16-06233-g001.png",
+    "Pasted image 20260427115149.png",
+    "Unconfirmed 774230.crdownload",
+    "Use cases part 1.md",
+    "Use cases part 2.md",
+    "Untitled.md",
+    "Materials/01 Bibliography.md",
+    "Materials/PDFs/electronic-transport-and-quantum-phenomena-in-nanowires.pdf",
+    "Materials/PDFs/Growth methods, enhanced photoluminescence, high hydrophobicity and light scattering of 4,40-bis(1,2,2-triphenylvinyl)biphenyl nanowires.pdf",
+    "Materials/PDFs/synthesis-and-fabrication-of-semiconductor-nanowires-2016.pdf",
+    "Materials/PDFs/Nanowires Properties and Applications A Review Study.pdf",
+    "Materials/PDFs/Large tunable intrinsic gap in rhombohedral-stacked tetralayer graphene.pdf",
+    "Unconfirmed 336875.crdownload",
+    "Сontext.md",
+    "02_Drafts.md",
+    "Materials/Zhang 2016.md",
+    "00 Structure.md",
+    "images.jpg.crdownload",
+    "Concept.canvas"
+  ]
+}

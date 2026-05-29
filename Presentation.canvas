@@ -1,0 +1,27 @@
+{
+	"nodes":[
+		{"id":"900cffb5cc532043","type":"file","file":"Production and Morphology control.md","x":-240,"y":-540,"width":900,"height":810},
+		{"id":"6f48a4f27c936552","type":"file","file":"Сontext.md","x":-880,"y":-410,"width":560,"height":680},
+		{"id":"2ca704c54cd473a5","type":"file","file":"Top-down-and-bottom-up-approaches-for-preparation-of-2D-Bi2O2-based-layered-materials.png","x":-226,"y":-1200,"width":866,"height":476},
+		{"id":"b79ba9bd9bc924fc","type":"file","file":"Properties.md","x":820,"y":-540,"width":1240,"height":860},
+		{"id":"1ea8536cddee485e","type":"file","file":"materials-16-06233-g001.png","x":-176,"y":440,"width":766,"height":521},
+		{"id":"cae0e2f329c5de63","type":"file","file":"41467_2019_13133_Fig1_HTML.png","x":969,"y":-1480,"width":842,"height":810},
+		{"id":"e531fdcb2e3685e5","type":"file","file":"Use cases part 1.md","x":820,"y":440,"width":1240,"height":760},
+		{"id":"8ffd8165b2bdd236","type":"file","file":"Use cases part 2.md","x":2440,"y":-100,"width":1200,"height":920},
+		{"id":"15d1c481bee15828","type":"file","file":"Microphotography-of-Flux1-RSFQ-processor-Processor-is-designed-for-20GHz-clock.webp","x":2440,"y":-1159,"width":720,"height":742},
+		{"id":"8edb3e293360d532","type":"file","file":"Result.md","x":3960,"y":260,"width":677,"height":244},
+		{"id":"625fb77f5f444160","type":"file","file":"a-Schematic-device-structure-of-the-QD-light-emitting-diode-QLED-consisting-of.webp","x":2592,"y":1000,"width":896,"height":348}
+	],
+	"edges":[
+		{"id":"88c346313fc10125","fromNode":"6f48a4f27c936552","fromSide":"right","toNode":"900cffb5cc532043","toSide":"left"},
+		{"id":"82e6e39a666122b7","fromNode":"900cffb5cc532043","fromSide":"top","toNode":"2ca704c54cd473a5","toSide":"bottom"},
+		{"id":"e257bf070c08d38c","fromNode":"900cffb5cc532043","fromSide":"right","toNode":"b79ba9bd9bc924fc","toSide":"left"},
+		{"id":"03caa450ae8e6922","fromNode":"900cffb5cc532043","fromSide":"bottom","toNode":"1ea8536cddee485e","toSide":"top"},
+		{"id":"bfb1b560aab13246","fromNode":"b79ba9bd9bc924fc","fromSide":"top","toNode":"cae0e2f329c5de63","toSide":"bottom"},
+		{"id":"ab849a70ca062ec2","fromNode":"b79ba9bd9bc924fc","fromSide":"bottom","toNode":"e531fdcb2e3685e5","toSide":"top"},
+		{"id":"bb595270537748a0","fromNode":"e531fdcb2e3685e5","fromSide":"right","toNode":"8ffd8165b2bdd236","toSide":"left"},
+		{"id":"b69eb3171a4eff54","fromNode":"8ffd8165b2bdd236","fromSide":"top","toNode":"15d1c481bee15828","toSide":"bottom"},
+		{"id":"6dee2c9993bdc012","fromNode":"8ffd8165b2bdd236","fromSide":"right","toNode":"8edb3e293360d532","toSide":"left"},
+		{"id":"791182bb7db20f0c","fromNode":"8ffd8165b2bdd236","fromSide":"bottom","toNode":"625fb77f5f444160","toSide":"top"}
+	]
+}

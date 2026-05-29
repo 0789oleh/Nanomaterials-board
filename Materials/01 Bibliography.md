@@ -1,0 +1,1 @@
+. Zhang A., Zheng G., M. Lieber C. Nanowires. Cham : Springer International Publishing, 2016. URL: [https://doi.org/10.1007/978-3-319-41981-7](https://doi.org/10.1007/978-3-319-41981-7) (date of access: 21.05.2026).
